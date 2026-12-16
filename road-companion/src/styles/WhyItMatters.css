@@ -1,0 +1,86 @@
+.why-it-matters-section {
+  background: linear-gradient(135deg, #fff7ed 0%, #fef2f2 100%);
+}
+
+.why-it-matters-section .subtitle {
+  color: #6b7280;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.fact-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #fed7aa;
+  transition: all 0.3s ease;
+}
+
+.fact-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(249, 158, 11, 0.15);
+  border-color: #f59e0b;
+}
+
+.fact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #fef2f2 0%, #fff7ed 100%);
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  color: #ef4444;
+}
+
+.fact-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #ef4444;
+  margin-bottom: 0.5rem;
+}
+
+.fact-label {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.facts-note {
+  text-align: center;
+  color: #6b7280;
+  font-size: 0.95rem;
+  font-style: italic;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .facts-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .fact-card {
+    padding: 1.5rem;
+  }
+
+  .fact-value {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .facts-grid {
+    grid-template-columns: 1fr;
+  }
+}
